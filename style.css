@@ -1,0 +1,9 @@
+.carousel-item img {
+    height: 450px;
+    object-fit: cover;
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}

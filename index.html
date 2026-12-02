@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KinoHub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning" href="#">KinoHub</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">მთავარი</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#top-movies">ფილმები</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#schedule">განრიგი</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#request-form">კონტაქტი</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="movieCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#movieCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#movieCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#movieCarousel" data-bs-slide-to="2"></button>
+            <button type="button" data-bs-target="#movieCarousel" data-bs-slide-to="3"></button>
+            <button type="button" data-bs-target="#movieCarousel" data-bs-slide-to="4"></button>
+        </div>
+        
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHeLfGrfYr0W55KJ23n9-vCFskTHDUHykZ03K3GNUPAg&s=10" class="d-block w-100" alt="Slide 1">
+            </div>
+            <div class="carousel-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4iua3V-GZ7TMFgJ1gp2e2QpbXv3hdqc3aezCJQKg8TRfu2Jv9Opk5F6t2&s=10" class="d-block w-100" alt="Slide 2">
+            <div class="carousel-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRtfxtJxQblGB17dNWEYvwW-PguAawiOpVrfAMoTeEjw&s=10" class="d-block w-100" alt="Slide 3">
+            </div>
+            <div class="carousel-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS43_Ogwe0FjAI1smlIMnrDJiYO8itQuWlehWCiwytKg&s=10" class="d-block w-100" alt="Slide 4">
+            </div>
+            <div class="carousel-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0VN3kSduqp48a7mI0QqQrnZMyv7Sg82FFj9E35sstLupJGHduLBDkBiY&s=10" class="d-block w-100" alt="Slide 5">
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#movieCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#movieCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <div class="container my-5">
+
+        <h2 id="top-movies" class="mb-4 text-center fw-bold">პოპულარული ფილმები</h2>
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://static.time.com/v3/assets/bltea6093859af6183b/blt36426df2926ba29d/6987632155a859f607a837a0/interstellar.jpg?branch=production&width=3840&quality=75&auto=webp&crop=3:2" class="card-img-top" alt="Interstellar">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Interstellar (2014)</h5>
+                        <p class="card-text text-muted">სამეცნიერო ფანტასტიკა • IMDb: 8.7</p>
+                        <p class="card-text">მკვლევართა ჯგუფი კოსმოსში მიემგზავრება კაცობრიობის გადასარჩენად ახალი პლანეტის საძიებლად.</p>
+                        <a href="#" class="btn btn-dark">ყურება</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfCRunZrrE8Lb34hGg0MTUUJAPWOGPt8ZrrMMu46ozOw&s=10" class="card-img-top" alt="Inception">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Inception (2010)</h5>
+                        <p class="card-text text-muted">მძაფრსიუჟეტიანი • IMDb: 8.8</p>
+                        <p class="card-text">ქურდი, რომელიც ადამიანების სიზმრებიდან საიდუმლოებებს იპარავს, ურთულეს დავალებას იღებს.</p>
+                        <a href="#" class="btn btn-dark">ყურება</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://i.guim.co.uk/img/static/sys-images/Film/Pix/pictures/2008/11/12/joker460.jpg?width=465&dpr=1&s=none&crop=none" class="card-img-top" alt="The Dark Knight">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">The Dark Knight (2008)</h5>
+                        <p class="card-text text-muted">დრამა / კრიმინალი • IMDb: 9.0</p>
+                        <p class="card-text">ბეტმენი უპირისპირდება გოთემის ყველაზე საშიშ და არაპროგნოზირებად დამნაშავეს — ჯოკერს.</p>
+                        <a href="#" class="btn btn-dark">ყურება</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 id="schedule" class="mb-4 fw-bold">კინოსეანსების განრიგი</h2>
+        <div class="table-responsive mb-5 bg-white p-3 rounded shadow-sm">
+            <table class="table table-striped table-bordered table-hover mb-0">
+                <thead class="table-dark">
+                    <tr>
+                        <th>#</th>
+                        <th>ფილმის დასახელება</th>
+                        <th>ჟანრი</th>
+                        <th>დაწყების დრო</th>
+                        <th>ბილეთის ფასი</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Interstellar</td>
+                        <td>ფანტასტიკა</td>
+                        <td>18:30</td>
+                        <td>15 ₾</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Inception</td>
+                        <td>თრილერი</td>
+                        <td>20:00</td>
+                        <td>18 ₾</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>The Dark Knight</td>
+                        <td>მძაფრსიუჟეტიანი</td>
+                        <td>22:15</td>
+                        <td>16 ₾</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Dune: Part Two</td>
+                        <td>სათავგადასავლო</td>
+                        <td>23:00</td>
+                        <td>20 ₾</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 id="request-form" class="mb-4 fw-bold">ფილმის მოთხოვნა</h2>
+        <form class="p-4 border rounded bg-white shadow-sm">
+            <div class="mb-3">
+                <label for="userName" class="form-label">სახელი</label>
+                <input type="text" class="form-control" id="userName" placeholder="შეიყვანეთ სახელი">
+            </div>
+
+            <div class="mb-3">
+                <label for="movieTitle" class="form-label">ფილმის დასახელება</label>
+                <input type="text" class="form-control" id="movieTitle" placeholder="ჩაწერეთ ფილმის სახელი">
+            </div>
+
+            <div class="mb-3">
+                <label for="genreSelect" class="form-label">ჟანრი</label>
+                <select class="form-select" id="genreSelect">
+                    <option selected>აირჩიეთ ჟანრი...</option>
+                    <option value="1">მძაფრსიუჟეტიანი</option>
+                    <option value="2">კომედია</option>
+                    <option value="3">დრამა</option>
+                    <option value="4">ფანტასტიკა</option>
+                    <option value="5">საშინელებათა</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label for="movieComment" class="form-label">დამატებითი ინფორმაცია</label>
+                <textarea class="form-control" id="movieComment" rows="3"></textarea>
+            </div>
+
+            <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="notifyCheck">
+                <label class="form-check-label" for="notifyCheck">შემატყობინეთ დამატებისას</label>
+            </div>
+
+            <button type="submit" class="btn btn-warning fw-bold">გაგზავნა</button>
+        </form>
+
+    </div>
+
+    <script src="https://cloudflare.com"></script>
+</body>
+</html>
